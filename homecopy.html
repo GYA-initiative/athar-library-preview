@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta property="og:title" content="تعلّم مع أثر | Learn with ATHAR"><meta property="og:description" content="منصة عربية تجمع الفرص التعليمية والتطوعية والمنح الدراسية ، وتربط الشباب العربي بالمعرفة والفرص لبناء مستقبل أفضل"><meta property="og:url" content="https://learn-with-athar.vercel.app"><meta property="og:image" content="https://learn-with-athar.vercel.app/og-v3.png"><meta property="og:image:type" content="image/png"><meta property="og:type" content="website"><meta property="og:site_name" content="Learn with ATHAR"><meta name="description" content="منصة عربية تجمع الفرص التعليمية والتطوعية والمنح الدراسية ، وتربط الشباب العربي بالمعرفة والفرص لبناء مستقبل أفضل"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ar_AR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="تعلّم مع أثر | Learn with ATHAR"><meta name="twitter:description" content="منصة عربية تجمع الفرص التعليمية والتطوعية والمنح الدراسية ، وتربط الشباب العربي بالمعرفة والفرص لبناء مستقبل أفضل"><meta name="twitter:image" content="https://learn-with-athar.vercel.app/og-v3.png"><title>تعلّم مع أثر | Learn with ATHAR</title><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="theme-color" content="#3f2a47"><link rel="preload" as="image" href="/logo-base.png?v=2" fetchpriority="high"><link rel="preload" as="image" href="/logo-cap.png?v=2" fetchpriority="high">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3"><link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=3"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f0eada;--s:#fff;--ink:#2B2030;--mute:#6B6070;--line:#DDD3BB;--brand:#3f2a47}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Cairo,Cairo,Tahoma,sans-serif}
+.bar{position:sticky;top:0;z-index:20;background:#3f2a47;color:#FFF7D6;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 10px;box-shadow:0 2px 14px #3f2a4755}
+.bar .br{display:flex;align-items:center;gap:8px;text-decoration:none;color:#FFF7D6;font-weight:800;font-size:20px;order:1}.bar .br img{width:34px;height:34px;border-radius:12px;background:#FFF7D6;padding:3px;object-fit:contain}
+.bar .jn{order:4;flex:1 1 100%;text-align:center;background:#FFF7D6;color:#3f2a47;font-weight:800;font-size:14px;padding:12px 10px;border-radius:16px;text-decoration:none;border:2px solid #C9B66A;line-height:1.2}
+.bar .mn{order:3;background:transparent;border:0;color:#FFF7D6;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;cursor:pointer}
+.bar .sr{order:4;flex:1 1 100%;position:relative}.bar .sr input{width:100%;padding:12px 44px 12px 16px;border-radius:999px;border:2px solid #FFF7D655;background:#FFF7D61f;color:#fff;font:inherit;font-size:15px}.bar .sr input::placeholder{color:#FFF7D6bb}.bar .sr svg{position:absolute;right:16px;top:50%;transform:translateY(-50%);pointer-events:none}
+.bar .dd{order:5;flex:1 1 100%;background:#54395e;border-radius:14px;max-height:0;opacity:0;visibility:hidden;overflow:hidden;padding:0 6px;transition:max-height .32s ease,opacity .25s,visibility .25s,padding .3s}.bar .dd.on{max-height:70vh;opacity:1;visibility:visible;padding:6px;overflow-y:auto}.bar .dd a{display:block;color:#FFF7D6;text-decoration:none;font-weight:700;padding:12px 14px;border-radius:10px}.bar .dd a:hover{background:#FFF7D622}
+ .secnav{order:2;flex:1 1 auto;min-width:0;display:flex;gap:6px;overflow-x:auto;padding:0 2px;scrollbar-width:none}
+ .secnav::-webkit-scrollbar{display:none}
+ .secnav a{flex:0 0 auto;color:#FFF7D6;text-decoration:none;font-weight:800;font-size:13px;padding:7px 12px;white-space:nowrap;border-radius:999px;border:1.5px solid #FFF7D644;transition:background .25s,color .25s,border-color .25s,transform .15s}
+ .secnav a:hover{background:#FFF7D622}
+ .secnav a:active{transform:scale(.95)}
+ .secnav a.on{background:#FFF7D6;color:#3f2a47;border-color:#FFF7D6}
+ .bar .dd{overflow:hidden;transition:opacity .22s ease,transform .22s ease;opacity:0;transform:translateY(-8px);pointer-events:none}
+ .bar .dd.on{opacity:1;transform:translateY(0);pointer-events:auto}
+ @keyframes pgIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+ header{animation:pgIn .55s ease both}
+ .wrap{animation:pgIn .6s .08s ease both}
+ .rv{opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*45ms)}.rv.in{opacity:1;transform:none}
+ .chip{transition:background .22s,color .22s,border-color .22s,transform .12s}.chips.play .chip{animation:chipIn .35s ease both;animation-delay:calc(var(--i,0)*25ms)}.chip.on{animation:chipOn .25s ease}@keyframes chipIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@keyframes chipOn{0%{transform:scale(.92)}60%{transform:scale(1.03)}100%{transform:scale(1)}}
+ .chip:active{transform:scale(.94)}
+ @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}header,.wrap,.hl .b,.hl .c,header p,header small,header .sr,.chips.play .chip,.chip.on{animation:none}.grid .card{opacity:1;transform:none;transition:box-shadow .2s}.bar .dd{transition:none}}
+@media(min-width:760px){.bar{padding:12px 28px}.bar .jn{padding:13px 10px;font-size:16px}.bar .dd{position:absolute;left:20px;top:calc(100% + 8px);width:240px;flex:none}}
+header{background:#f7f1e1;color:#3f2a47;padding:18px 16px 30px;text-align:center}
+.hl{position:relative;display:block;width:150px;aspect-ratio:300/317;margin:0 auto}.hl img{width:100%;height:auto;display:block}.hl .c{position:absolute;left:48%;top:0.6309%;width:51.3333%}.hl .b{will-change:transform,opacity;animation:hlB .6s ease both}.hl .c{will-change:transform,opacity;animation:hlC .55s cubic-bezier(.3,1.35,.5,1) .45s both}header p{will-change:transform,opacity;animation:hlU .5s ease .85s both}header small{will-change:transform,opacity;animation:hlU .5s ease 1s both}header .sr{will-change:transform,opacity;animation:hlU .5s ease 1.15s both}@keyframes hlB{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes hlC{from{opacity:0;transform:translateY(-46px)}to{opacity:1;transform:none}}@keyframes hlU{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}header p{margin:6px auto 0;max-width:560px;font-weight:600;font-size:17px;line-height:1.7}header small{display:block;opacity:.7;margin-top:4px;font-size:14px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.sb{margin:-30px auto 0;max-width:640px}
+.sb input{width:100%;padding:16px 20px;border-radius:14px;border:0;box-shadow:0 6px 20px #0002;font:inherit;font-size:17px}
+.chipsx{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:6px;margin:14px 0 8px}.chips{display:contents}.chipsx #fields>.chip:first-child{grid-column:1/-1;justify-self:center;width:auto;padding-left:20px;padding-right:20px}
+.chip{border:1px solid var(--line);background:var(--s);border-radius:99px;padding:6px 8px;cursor:pointer;font:inherit;font-size:12.5px;color:var(--ink);text-align:center;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:52px;line-height:1.3}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}.chip.gall{border-color:var(--brand);color:var(--brand);font-weight:700}.chip.gall.on{color:#fff}
+.chip small{opacity:.65;font-size:11px}.chip:disabled{pointer-events:none}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:8px}
+.cnt{text-align:center;color:var(--mute);font-size:14px;margin:10px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;padding-bottom:40px}
+.card{content-visibility:auto;contain-intrinsic-size:auto 240px;background:var(--s);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;transition:box-shadow .15s}
+@media(hover:hover){.card:hover{box-shadow:0 8px 18px #0001}}
+.top{display:flex;gap:10px;align-items:center}
+.logo{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;overflow:hidden;font-weight:800;color:var(--brand);flex:none}
+.logo img{width:28px;height:28px;object-fit:contain}
+.pl{font-size:13px;color:var(--mute)}
+.card h3{margin:0;font-size:16px;line-height:1.4}.card .src{font-size:11px;line-height:1.35;color:#8b7a94;margin:2px 0 6px;word-break:break-all;direction:ltr;text-align:right;opacity:.9}
+.meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;font-size:12px}
+.tag{padding:2px 9px;border-radius:99px;background:#E9E1CC;color:var(--mute)}
+.cert{color:#fff}
+.go{font-size:13px;color:var(--brand);font-weight:700}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:20px 16px 40px}footer .fnd{font-size:15px;color:var(--mute);margin-bottom:6px}footer .fnd b{color:var(--brand);font-weight:800;font-size:19px;unicode-bidi:isolate}
+.leg{text-align:center;font-size:13px;color:var(--mute);margin-top:6px}
+header .sr{position:relative;max-width:520px;margin:16px auto 0}header .sr input{width:100%;padding:13px 46px 13px 16px;border-radius:999px;border:2px solid #3f2a47;background:#fff;color:#3f2a47;font:inherit;font-size:16px;box-shadow:0 4px 14px #3f2a4722}header .sr input::placeholder{color:#6B6070}header .sr svg{position:absolute;right:16px;top:50%;transform:translateY(-50%);pointer-events:none}
+
+.act{display:flex;gap:8px;margin-top:auto;padding-top:4px}
+.btn{flex:1;display:inline-flex;align-items:center;justify-content:center;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 12px;border-radius:10px;border:0;cursor:pointer;font:inherit}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);flex:0 0 auto}
+.card{cursor:pointer}
+#sent{height:2px}
+#mv{position:fixed;inset:0;background:#3f2a47aa;display:none;align-items:flex-end;justify-content:center;z-index:80}
+#mv.on{display:flex}
+.mcard{background:#fff;border-radius:18px 18px 0 0;width:100%;max-width:560px;max-height:86vh;overflow:auto;padding:20px 18px 28px;animation:mUp .25s ease}
+@keyframes mUp{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+@media(min-width:640px){#mv{align-items:center;padding:24px}.mcard{border-radius:18px}}
+.mhead{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px}
+.mhead h3{margin:0;font-size:19px;line-height:1.5}
+#mx{border:0;background:var(--bg);color:var(--ink);width:34px;height:34px;border-radius:10px;font-size:16px;cursor:pointer;flex:none}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+.mrow b{color:var(--mute);font-weight:600;white-space:nowrap}
+.mdesc{margin:12px 0 4px;font-size:14px;line-height:1.7;color:var(--ink,#222)}
+.mnote{color:var(--mute);font-size:13px;margin:12px 0 0}
+
+/* founder credit */
+.fndbar{background:#f7f1e1;border-top:1px solid #3f2a471a;border-bottom:1px solid #C9B66A66;padding:16px 16px 18px;text-align:center}
+.fndbar-in{max-width:760px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
+.fndbar-lb{font-size:11.5px;font-weight:800;letter-spacing:.26em;color:#B7810A;margin-bottom:4px}
+.fndbar-nm{font-size:clamp(26px,5.6vw,40px);line-height:1.2;font-weight:800;color:#3f2a47}
+.fndbar-rl{display:block;width:74px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#C9B66A,transparent);margin:9px auto 7px}
+.fndbar-ttl{font-size:12.5px;font-weight:700;color:#6B6070}
+.fndbar-wa{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:5px 13px;border-radius:999px;border:1px solid #DDD3BB;background:#fffdf7;color:#6B6070;text-decoration:none;font-size:13.5px;font-weight:700;transition:color .2s,border-color .2s,background .2s}
+.fndbar-wa:hover{color:#3f2a47;border-color:#C9B66A;background:#fff}
+.fndbar-wa svg{opacity:.75;flex:none}
+</style><link rel="stylesheet" href="touch.css?v=1"></head><body>
+<nav class="bar"><a class="br" href="/">أثر</a><button class="mn" id="mn" aria-label="القائمة"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFF7D6" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><div class="dd" id="dd"><a href="/">الرئيسية</a><a href="/library">مكتبة الفرص</a><a href="/competitions">مسابقات وهاكاثونات</a><a href="/conferences">مؤتمرات ومنتديات</a><a href="/apply.html">كن جزءًا من أثر</a><a href="/partners.html">الشراكات والتعاون</a><a href="/feedback.html">تواصل معنا</a><a href="/about.html">عن المنصة</a></div><div class="secnav"><a class="on" href="/">الكورسات</a><a href="/scholarships">المنح</a><a href="/volunteering">التطوع</a></div></nav>
+<header><span class="hl"><img class="b" src="/logo-base.png?v=2" alt="أثر" width="300" height="317" fetchpriority="high"><img class="c" src="/logo-cap.png?v=2" alt="" aria-hidden="true" width="154" height="116" fetchpriority="high"></span><p>منصة عربية تجمع لك الكورسات وفرص التطوع والمنح الدراسية في مكان واحد</p><small>Courses, Scholarships &amp; Volunteering</small><div class="sr hs"><input id="q" type="search" placeholder="ابحث عن كورس أو منصة أو مجال..." aria-label="بحث"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3f2a47" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div></header>
+<section class="fndbar" aria-label="المؤسس"><div class="fndbar-in"><span class="fndbar-lb">FOUNDER &amp; CEO</span><div class="fndbar-nm" dir="ltr">Mohamed Ahmed Ali</div><span class="fndbar-rl" aria-hidden="true"></span><span class="fndbar-ttl">مؤسس منصة أثر</span></div></section>
+<div class="wrap">
+
+<div class="chipsx" id="fgrid">
+<div class="chips" id="fields"></div>
+<div class="chips" id="certs"></div>
+<div class="chips" id="langs"></div>
+</div>
+<p class="cnt" id="cnt"></p>
+<div class="grid" id="out"></div>
+<div id="sent"></div>
+</div>
+<div id="mv" role="dialog" aria-modal="true" aria-label="تفاصيل الكورس"><div class="mcard"><div class="mhead"><h3 id="mt"></h3><button id="mx" type="button" aria-label="إغلاق">✕</button></div><div id="mb"></div></div></div>
+<footer><div class="fnd"><b dir="ltr">Mohamed Ahmed Ali</b> · المؤسس والرئيس التنفيذي</div>ATHAR بيجمع المنح والكورسات وفرص التطوع من مصادرها الرسمية وبيوديك لها مباشرة. المواعيد والشروط بتتغير، راجع الصفحة الرسمية قبل التقديم.</footer>
+<script defer src="courses.js?v=5"></script><script defer src="icons.js?v=4"></script><script defer src="marks.js?v=2"></script><script defer src="index-inline.js?v=9"></script><script defer src="index-inline2.js?v=1"></script><script defer src="index-inline3.js?v=1"></script></body></html>
