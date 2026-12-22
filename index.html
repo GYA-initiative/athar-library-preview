@@ -286,7 +286,7 @@ var TSPEC={
 };
 function newCode(){var A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',s='';for(var i=0;i<5;i++)s+=A[Math.floor(Math.random()*A.length)];return 'ATH-'+s}
 var TL={};TYPES.forEach(function(t){TL[t.k]=t.l});
-var PTS=10,KEY='athar_library_v1';
+var PTS=10,KEY='athar_library_v2';
 var MON=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
 var STL={new:'قيد المراجعة',approved:'منشورة',rejected:'مرفوضة'};
 
@@ -339,18 +339,22 @@ function logoHtml(url,org){
   var h=L.hostOf(url),letter=String(org||h||'?').trim().charAt(0);
   return '<span class="logo" data-l="'+esc(letter)+'"><img src="https://www.google.com/s2/favicons?domain='+encodeURIComponent(h)+'&sz=64" alt="" loading="lazy" onerror="this.parentNode.textContent=this.parentNode.getAttribute(\'data-l\')"></span>';
 }
+function daysWord(d){if(d===1)return 'يوم واحد';if(d===2)return 'يومان';return d<=10?d+' أيام':d+' يومًا'}
+function hasDeadline(x){
+  var spec=(L.TSPEC&&L.TSPEC[x.type])||[];
+  return spec.some(function(f){return f.k==='deadline'});
+}
 function dlText(x){
+  if(!hasDeadline(x)||!x.deadline)return '';
   var d=L.daysLeft(x.deadline);
-  if(!x.deadline)return '';
-  if(d!==null&&d<0)return '<span class="dl2 over">قفل التقديم</span>';
-  if(d!==null&&d<=30)return '<span class="dl2 soon">'+icoClock()+' يتبقى '+d+(d===1?' يوم':' أيام')+' · '+esc(L.fmtDate(x.deadline))+'</span>';
+  if(d!==null&&d<0)return '<span class="dl2 over">انتهى التقديم</span>';
+  if(d!==null&&d<=30)return '<span class="dl2 soon">'+icoClock()+' آخر موعد: '+esc(L.fmtDate(x.deadline))+' · يتبقى '+daysWord(d)+'</span>';
   return '<span class="dl2">آخر موعد: '+esc(L.fmtDate(x.deadline))+'</span>';
 }
 function metaTags(x){
   var m=x.meta||{},out=[];
-  ['level','lang','cert','paid','funding','degree','duration','hours','prize','team','coverage','venue'].forEach(function(k){
+  ['level','lang','cert','paid','funding','degree','duration','hours','prize','team','coverage'].forEach(function(k){
     var v=m[k];if(!v)return;
-    if(k==='venue')return;
     v=String(v);out.push(v.length>24?v.slice(0,24)+'…':v);
   });
   return out;
@@ -366,7 +370,7 @@ function tagsHtml(x){
 function cardHtml(x){
   var d=L.daysLeft(x.deadline);
   return '<article class="card2">'+
-    '<div class="c2top"><span class="bdg b-'+x.type+'">'+esc(L.typeLabel(x.type))+'</span>'+(x.featured?'<span class="feat">مميزة</span>':'')+(d!==null&&d>=0&&d<=30?'<span class="cdown">يتبقى '+d+(d===1?' يوم':' أيام')+'</span>':'')+'</div>'+
+    '<div class="c2top"><span class="bdg b-'+x.type+'">'+esc(L.typeLabel(x.type))+'</span>'+(x.featured?'<span class="feat">مميزة</span>':'')+'</div>'+
     '<div class="c2org">'+logoHtml(x.url,x.org)+'<span>'+esc(x.org||L.hostOf(x.url))+'</span></div>'+
     '<h3>'+esc(x.title)+'</h3>'+
     (x.desc?'<p class="c2desc">'+esc(x.desc)+'</p>':'')+
@@ -722,7 +726,7 @@ function renderAdmin(){
   '<div class="note">تظهر وسيلة التواصل هنا للإدارة فقط. في النسخة النهائية ستكون هذه الصفحة خلف تسجيل دخول المدير عبر رابط مستقل.<br><br><button class="btn ghost sm" type="button" id="reset">إعادة ضبط البيانات التجريبية</button></div>'+
   '</div>';
   var rt=document.getElementById('reset');
-  if(rt)rt.addEventListener('click',function(){try{localStorage.removeItem('athar_library_v1')}catch(e){}location.reload()});
+  if(rt)rt.addEventListener('click',function(){try{localStorage.removeItem('athar_library_v2')}catch(e){}location.reload()});
   var aq=document.getElementById('aq');
   if(aq)aq.addEventListener('input',function(){adminQ=aq.value;var pos=aq.selectionStart;renderAdmin();var n=document.getElementById('aq');if(n){n.focus();try{n.setSelectionRange(pos,pos)}catch(e){}}});
 }
